@@ -1,0 +1,201 @@
+image,name,national_id,verified_by_human,reviewer,excluded,exclude_reason
+ID1.jpg,رغد خليل مراد مؤيد رامي,8026959628232,True,Senior CV Engineer,True,invalid_nid
+ID101.jpg,إشراق حسين إبراهيم عمري رجب,36484682812652,True,Senior CV Engineer,False,
+ID103.jpg,فوزية نور عماد طارق فارس,26604066274001,True,Senior CV Engineer,False,
+ID104.jpg,رانيا حبيب خالد عمر صلاح,29809228866488,True,Senior CV Engineer,False,
+ID105.jpg,صلاح رائد صالح إدريس عادل,20467943010053,True,Senior CV Engineer,False,
+ID106.jpg,حبيبة أمجد فارس أسامة سامر,29139760701023,True,Senior CV Engineer,False,
+ID108.jpg,رجب إبراهيم عبدالكريم معتز حسام,22630712052258,True,Senior CV Engineer,False,
+ID113.jpg,سما رياض عمرى صالح وائل,27511131228877,True,Senior CV Engineer,False,
+ID114.jpg,وليد معتز مؤيد عمرو طارق,29510148421286,True,Senior CV Engineer,False,
+ID116.jpg,زين طلال وائل مصطف حبيب,27701504245014,True,Senior CV Engineer,False,
+ID117.jpg,ذينب عبدالله زياد _ أيهم نور,27308128788501,True,Senior CV Engineer,False,
+ID118.jpg,إسراء حاتم عيس سليمان حاتم,21126813392218,True,Senior CV Engineer,False,
+ID119.jpg,عبدالله إبراهيم سليمان معتز هاني,27202217043530,True,Senior CV Engineer,False,
+ID12.jpg,هاني عصام رامي خالد رشيد,29912146484220,True,Senior CV Engineer,False,
+ID120.jpg,مريم شادى معتز صلاح بلال,30005298945257,True,Senior CV Engineer,False,
+ID121.jpg,سميرة جلال علي وائل عبدالكريم,26112094990006,True,Senior CV Engineer,False,
+ID122.jpg,هدى عبدالرحمن مالك هاني عمرو,26701815462015,True,Senior CV Engineer,False,
+ID123.jpg,منصور رجب جهاد رشاد عبدالمجيد,26907294086482,True,Senior CV Engineer,False,
+ID124.jpg,زهراء منصور عبدالرحمن إدريس ريا,30012243779282,True,Senior CV Engineer,False,
+ID126.jpg,رجب إدريس سليمان رشاد رامي,28006261008256,True,Senior CV Engineer,False,
+ID128.jpg,إشراق رضا علي حاتم كامل,30404139259240,True,Senior CV Engineer,False,
+ID129.jpg,سهر حسام رجب رافت صلاح,30512041186616,True,Senior CV Engineer,False,
+ID13.jpg,حاتم رشاد منصور طلال مالك,3030903384984,True,auto_ocr_v2,True,invalid_nid
+ID133.jpg,فارس سعيد عماد زكريا عادل,27204182068014,True,auto_ocr_v2,False,
+ID134.jpg,آمنة زين جمال حسام ماجد,26405248884326,True,auto_ocr_v2,False,
+ID135.jpg,بلال هاني وليد خالد فارس,29810024418819,True,auto_ocr_v2,False,
+ID141.jpg,معتز جهاد رياض عبدالرحمن فارس,27109026435021,True,auto_ocr_v2,False,
+ID142.jpg,عمر أمجد رؤوف فارس عبدالرحمز,26306268041339,True,auto_ocr_v2,False,
+ID143.jpg,مراد خالد حمزة مجدى رائد,29710162619437,True,auto_ocr_v2,False,
+ID144.jpg,عبدالمجيد دضا عماد كامل رامي,30210258995886,True,auto_ocr_v2,False,
+ID146.jpg,فدح طلال عمران رضوان رياض,28210216078368,True,auto_ocr_v2,False,
+ID148.jpg,سماح مصطف عمرو صالح سليمان,26406146605786,True,auto_ocr_v2,False,
+ID149.jpg,ريم عادل محمود رجب عبدالله,30503142256160,True,auto_ocr_v2,False,
+ID15.jpg,عادل عيس مراد عمران جلال,26408063096475,True,auto_ocr_v2,False,
+ID150.jpg,رؤى رائد فهد أيمن مصطف,26210165037263,True,auto_ocr_v2,False,
+ID151.jpg,سما حبيب عماد منصور جهاد,29806267394601,True,auto_ocr_v2,False,
+ID154.jpg,جمانة عبدالكريم كامل دضا فهد,29808302259580,True,auto_ocr_v2,False,
+ID155.jpg,حاتم رؤوف جمال حبيب عمران,28601211210054,True,auto_ocr_v2,False,
+ID159.jpg,لطبفة مالك رضا ماجد مراد,26603149505264,True,auto_ocr_v2,False,
+ID16.jpg,حسين هاني رائف فارس رائف,26409276540696,True,auto_ocr_v2,False,
+ID161.jpg,سعبد رياض وائل جمال منصور,27803176360207,True,auto_ocr_v2,False,
+ID162.jpg,مريم جهاد مجدى عمر هاني,30605295987661,True,auto_ocr_v2,False,
+ID163.jpg,آمنة رائد حافظ حسام عبدالله,30301099799067,True,auto_ocr_v2,False,
+ID165.jpg,إشراق زين صلاح سليمان زكريا,27710175330355,True,auto_ocr_v2,False,
+ID166.jpg,حبيبة رياض إياد فادى مالك,29311179578130,True,auto_ocr_v2,False,
+ID168.jpg,جميلة دضا فارس شادي وائل,30409302117617,True,auto_ocr_v2,False,
+ID171.jpg,نسرين يوسف كامل سامي صالح,27802303784934,True,auto_ocr_v2,False,
+ID172.jpg,إيناس سرحان كامل عمرو عبدالله,29312255214290,True,auto_ocr_v2,False,
+ID173.jpg,روان عبدالرحمن حاتم عمرى ناصر,28104184880995,True,auto_ocr_v2,False,
+ID175.jpg,علي ناصر عبدالرحمن رائد سعبد,27201152393184,True,auto_ocr_v2,False,
+ID176.jpg,ديحانة معتز رشاد جمال حسين,26602281307526,True,auto_ocr_v2,False,
+ID177.jpg,طارق رائد سعيد خالد رجب,30603103722043,True,auto_ocr_v2,False,
+ID178.jpg,دنيا مراد فادى إياد عبدالرحمن,30801031235728,True,auto_ocr_v2,False,
+ID179.jpg,مبادة شادى عمران عمران حمزة,28704244329371,True,auto_ocr_v2,False,
+ID18.jpg,نادية عدي عدي عبدالمجيد رائد,28807223766958,True,auto_ocr_v2,False,
+ID180.jpg,ريحانة رضا جلال مراد رشيد,26807259589694,True,auto_ocr_v2,False,
+ID181.jpg,براء طلال مالك إدريس عبدالرحمز,29703119208579,True,auto_ocr_v2,False,
+ID182.jpg,محمد رائد عادل عماد زياد,30105255489576,True,auto_ocr_v2,False,
+ID183.jpg,ليل حسين مراد دضا هشام,27701156152397,True,auto_ocr_v2,False,
+ID185.jpg,صلاح نواف ياسر إياد بلال,2670827507771,True,auto_ocr_v2,True,invalid_nid
+ID186.jpg,ندى عبدالمجيد رشيد رافت أيهم,27006102859102,True,auto_ocr_v2,False,
+ID187.jpg,نادية خالد نواف عمرو أمجد,29611272647387,True,auto_ocr_v2,False,
+ID188.jpg,عمرو طلال أكدم عبدالله رؤوف,30609098573970,True,auto_ocr_v2,False,
+ID189.jpg,ندى عبدالله أحمد ماجد _ أكدم,28008214663136,True,auto_ocr_v2,False,
+ID195.jpg,مصطف حافظ بلال هانر مصطف,26403106671607,True,auto_ocr_v2,False,
+ID196.jpg,سهر عبدالرحمن فارس رؤوف زكريا,30508109587163,True,auto_ocr_v2,False,
+ID197.jpg,عبيد أيهم فارس إياد مجدى,28109284869820,True,auto_ocr_v2,False,
+ID2.jpg,أيهم جمال عمران إبراهيم نواف,28104126505106,True,auto_ocr_v2,False,
+ID21.jpg,حنين عبدالعزيز عمران فارس عماد,26601014084316,True,auto_ocr_v2,False,
+ID23.jpg,ناهد زين أحمد عبدالرحمن ياسر,30402207491720,True,auto_ocr_v2,False,
+ID24.jpg,سعبد عماد عماد حاتم عبدالله,28710184430494,True,auto_ocr_v2,False,
+ID25.jpg,رياض رافت أمجد رشيد وائل,26909264841085,True,auto_ocr_v2,False,
+ID26.jpg,عبدالكريم حبيب رؤوف بلال حاتم,28208229350596,True,auto_ocr_v2,False,
+ID27.jpg,أمجد يوسف أكدم طارق جمال,27507061582001,True,auto_ocr_v2,False,
+ID3.jpg,رافت رائف علي رائف فارس,27603232752758,True,auto_ocr_v2,False,
+ID30.jpg,هاني وائل رائد صلاح عادل,30601168375021,True,auto_ocr_v2,False,
+ID33.jpg,أكدم حسين جمال عيس عيس,26202157311688,True,auto_ocr_v2,False,
+ID35.jpg,سناء رشاد علي أيهم ماجد,30001047190769,True,auto_ocr_v2,False,
+ID37.jpg,عمر خليل سليمان أمجد عبدالرحم,27510132226444,True,auto_ocr_v2,False,
+ID38.jpg,وليد محمود حمزة عماد جهاد,29002075488761,True,auto_ocr_v2,False,
+ID39.jpg,سجر عمري معتز علاء إياد,30701307184413,True,auto_ocr_v2,False,
+ID4.jpg,عصام رائف حسين زكريا ماجد,26410215098263,True,auto_ocr_v2,False,
+ID42.jpg,أكدم أيمن رائد صلاح رائد,289101271ا3923,True,auto_ocr_v2,True,invalid_nid
+ID43.jpg,داليا ماجد حسام حسين محمد,28401063481321,True,auto_ocr_v2,False,
+ID44.jpg,عبدالرحمن مراد عبدالكريم نور عمرو,28711193403076,True,auto_ocr_v2,False,
+ID45.jpg,سهر عبدالرحمن حافظ رائد عمرو,29001103594392,True,auto_ocr_v2,False,
+ID46.jpg,رجب جهاد حاتم رامي محمود,26908035912890,True,auto_ocr_v2,False,
+ID47.jpg,معتز إلياس سعيد عبدالمجيد طلال,28509264802043,True,auto_ocr_v2,False,
+ID48.jpg,نهر رامي رامي زين إدريس,26212241757031,True,auto_ocr_v2,False,
+ID51.jpg,وائل رياض خالد رائد شادي,29501312341735,True,auto_ocr_v2,False,
+ID52.jpg,إدريس نور جلال أحمد سليمان,29309216826334,True,auto_ocr_v2,False,
+ID53.jpg,عبدالمجيد إدريس رشاد هشام أحمد,28406141655765,True,auto_ocr_v2,False,
+ID54.jpg,رشيد مالك سليمان سمير عيس,27111062751859,True,auto_ocr_v2,False,
+ID55.jpg,فارس وائل مصطف حافظ صالح,30803243531157,True,auto_ocr_v2,False,
+ID56.jpg,عبدالرحمن رشاد عمرو عبدالله إدريس,27104042242899,True,auto_ocr_v2,False,
+ID58.jpg,آبة جهاد رياض ناصر عيس,26704266910438,True,auto_ocr_v2,False,
+ID59.jpg,جهاد رائف عماد مراد عبدالعزيز,28303132965286,True,auto_ocr_v2,False,
+ID60.jpg,مؤيد رضا رياض شادى عبدالله,29205135604186,True,auto_ocr_v2,False,
+ID66.jpg,سهاد إلياس عمرو عادل زكريا,26408014976896,True,auto_ocr_v2,False,
+ID67.jpg,عبدالعزيز حبيب حافظ أكدم نور,30201084031406,True,auto_ocr_v2,False,
+ID69.jpg,مريم عبدالمجيد ياسر أحمد حاتم,28808248345626,True,auto_ocr_v2,False,
+ID70.jpg,حسين عمرى جمال جهاد أحمد,29107182798752,True,auto_ocr_v2,False,
+ID71.jpg,خالد محمد عمرو رشاد علاء,28601016498203,True,auto_ocr_v2,False,
+ID75.jpg,جلال يوسف مجدي جمال عماد,29107313841464,True,auto_ocr_v2,False,
+ID76.jpg,سهر خالد أمجد عىل محمد,26604191179571,True,auto_ocr_v2,False,
+ID77.jpg,وائل ياسر نواف عدي جلال,28503129689762,True,auto_ocr_v2,False,
+ID8.jpg,عبدالله عمران عماد يوسف ماجد,27510057786529,True,auto_ocr_v2,False,
+ID81.jpg,سجر عادل هشام ماجد عبدالعزيز,3080310564730ا,True,auto_ocr_v2,True,invalid_nid
+ID82.jpg,غزل مصطف جلال فادى محمد,29510063924591,True,auto_ocr_v2,False,
+ID83.jpg,جهاد رشاد خالد يوسف عبدالله,27911194454716,True,auto_ocr_v2,False,
+ID84.jpg,مجدى خالد عماد عبدالكريم فارس,27303043170109,True,auto_ocr_v2,False,
+ID85.jpg,وائل رامي رائد رامي عماد,30703314550159,True,auto_ocr_v2,False,
+ID86.jpg,فارس جمال جهاد ياسر سعبد,28209102980475,True,auto_ocr_v2,False,
+ID89.jpg,طلال عادل عمرى صلاح دضا,28311136171509,True,auto_ocr_v2,False,
+ID9.jpg,حنين عبدالمجيد _أيهم مؤيد عماد,26602038517694,True,auto_ocr_v2,False,
+ID90.jpg,أيمن عمران رامي أمجد رياض,29708096250361,True,auto_ocr_v2,False,
+ID91.jpg,فادي هشام نور جلال جمال,30102269342368,True,auto_ocr_v2,False,
+ID97.jpg,جمان إياد حافظ رائف إدريس,28411124543801,True,auto_ocr_v2,False,
+ID98.jpg,مي وليد دضا عبدالله عبدالمجيد,29001314140450,True,auto_ocr_v2,False,
+ID99.jpg,نورهان رائف رشاد رشاد نواف,28007127687729,True,auto_ocr_v2,False,
+augmented_0_8490012.jpg,مر منصور ماجد أسامة جلال,26502216278741,True,auto_ocr_v2,False,
+augmented_101_9673775.jpg,,5066010232,True,auto_ocr_v2,True,empty_name+invalid_nid
+augmented_107_5662090.jpg,مصطف حافظ بلال هاني مصطف,26403106671607,True,auto_ocr_v2,False,
+augmented_108_1930684.jpg,ل,28015006,True,auto_ocr_v2,True,invalid_nid
+augmented_10_2354819.jpg,جميلة علاء رشاد صالح رجب,27105252608547,True,auto_ocr_v2,False,
+augmented_112_2311505.jpg,أبهم جمال عمران إبراهيم نواف,28104126505106,True,auto_ocr_v2,False,
+augmented_113_7226106.jpg,,8717010006,True,auto_ocr_v2,True,empty_name+invalid_nid
+augmented_114_1286683.jpg,حنين عبدالعزيز عمران فارس عماد,26601014084316,True,auto_ocr_v2,False,
+augmented_118_7956103.jpg,رياض رافت أمجد رشيد وائل,26909264841085,True,auto_ocr_v2,False,
+augmented_120_9990913.jpg,,2017015751,True,auto_ocr_v2,True,empty_name+invalid_nid
+augmented_121_9643475.jpg,,2616016551,True,auto_ocr_v2,True,empty_name+invalid_nid
+augmented_122_726955.jpg,,6667015006,True,auto_ocr_v2,True,empty_name+invalid_nid
+augmented_125_3373831.jpg,,861608821,True,auto_ocr_v2,True,empty_name+invalid_nid
+augmented_127_550475.jpg,اكدم حسين جمال عيس عيس,26202157311688,True,auto_ocr_v2,False,
+augmented_130_1310858.jpg,سهام صالح إياد كامل جمال,29008058505524,True,auto_ocr_v2,False,
+augmented_131_7669932.jpg,نف,6110715751,True,auto_ocr_v2,True,invalid_nid
+augmented_132_4481934.jpg,وليد محمود حمزة عماد جهاد,29002075488761,True,auto_ocr_v2,False,
+augmented_135_2849441.jpg,جنر جمال رشاد سامر محمد,27512188108724,True,auto_ocr_v2,False,
+augmented_138_6654768.jpg,دالا ماجد حسام حسين محمد,28401063481321,True,auto_ocr_v2,False,
+augmented_140_9533371.jpg,سهر عبدالرحمن حافظ رائد عمرو,29001103594392,True,auto_ocr_v2,False,
+augmented_141_9986765.jpg,رجب جهاد حاتم رامي محمود,26908035912890,True,auto_ocr_v2,False,
+augmented_142_4659876.jpg,معتز إلياس سعيد عبدالمجيد طلال,28509264802043,True,auto_ocr_v2,False,
+augmented_143_3102679.jpg,,3666627,True,auto_ocr_v2,True,empty_name+invalid_nid
+augmented_147_8550492.jpg,,1617015551,True,auto_ocr_v2,True,empty_name+invalid_nid
+augmented_148_4929231.jpg,ادريس نور جلال أحمد سليمان ^ مرلة,29309216826334,True,auto_ocr_v2,False,
+augmented_149_3760742.jpg,,37201387,True,auto_ocr_v2,True,empty_name+invalid_nid
+augmented_157_2610103.jpg,,615016551,True,auto_ocr_v2,True,empty_name+invalid_nid
+augmented_161_8637289.jpg,,561078751,True,auto_ocr_v2,True,empty_name+invalid_nid
+augmented_166_8311316.jpg,مريم عبدالمجيد ياسر أحمد حاتم,28808248345626,True,auto_ocr_v2,False,
+augmented_168_8313899.jpg,,8717017551,True,auto_ocr_v2,True,empty_name+invalid_nid
+augmented_174_3025751.jpg,سهر خالد أمجد عبد محمد,26604191179571,True,auto_ocr_v2,False,
+augmented_175_3285929.jpg,,6716065851,True,auto_ocr_v2,True,empty_name+invalid_nid
+augmented_176_3446635.jpg,,661675751,True,auto_ocr_v2,True,empty_name+invalid_nid
+augmented_178_9744417.jpg,,5010715751,True,auto_ocr_v2,True,empty_name+invalid_nid
+augmented_17_5787480.jpg,,667715751,True,auto_ocr_v2,True,empty_name+invalid_nid
+augmented_185_8963477.jpg,,11501681,True,auto_ocr_v2,True,empty_name+invalid_nid
+augmented_186_4044420.jpg,رضوان شادى وائل مصد شارع الجممو نة,29806189696586,True,auto_ocr_v2,False,
+augmented_187_3395839.jpg,ذ> دي عمرو ياسر صلاح ع الجمهورية,2701161,True,auto_ocr_v2,True,invalid_nid
+augmented_18_4791073.jpg,,3607544,True,auto_ocr_v2,True,empty_name+invalid_nid
+augmented_190_1215222.jpg,أيمن عمران رامي أمجد رياض,29708096250361,True,auto_ocr_v2,False,
+augmented_196_8226757.jpg,زهراء بلال عمرو مالك عبدالرحمن,28808047405070,True,auto_ocr_v2,False,
+augmented_19_2139234.jpg,,5017017251,True,auto_ocr_v2,True,empty_name+invalid_nid
+augmented_22_762135.jpg,إسراء حاتم عيس سليمان حاتم,28112212933186,True,auto_ocr_v2,False,
+augmented_25_5882849.jpg,مريم شادى معتز صلاح بلال,30005298945257,True,auto_ocr_v2,False,
+augmented_26_3747107.jpg,,5016717251,True,auto_ocr_v2,True,empty_name+invalid_nid
+augmented_29_6612415.jpg,زهراء منصور عبدالرحمن إدريس ريا,30012243779282,True,auto_ocr_v2,False,
+augmented_30_757899.jpg,,0615013851,True,auto_ocr_v2,True,empty_name+invalid_nid
+augmented_31_6882719.jpg,رجب إدريس سليمان رشاد رامي,28006261008256,True,auto_ocr_v2,False,
+augmented_32_9014769.jpg,ذكريا سمير فادى حاتم رياض,27307129776274,True,auto_ocr_v2,False,
+augmented_33_2128919.jpg,,6715015006,True,auto_ocr_v2,True,empty_name+invalid_nid
+augmented_35_7037727.jpg,حاتم رشاد منصور طلال مالك,3030903384098,True,auto_ocr_v2,True,invalid_nid
+augmented_38_2643016.jpg,فهد محمد رجب خالد رامى,29212063387251,True,auto_ocr_v2,False,
+augmented_40_5883713.jpg,,366501325ا,True,auto_ocr_v2,True,empty_name+invalid_nid
+augmented_42_4993099.jpg,,2610715006,True,auto_ocr_v2,True,empty_name+invalid_nid
+augmented_43_4599039.jpg,,80175551,True,auto_ocr_v2,True,empty_name+invalid_nid
+augmented_45_1636726.jpg,,,True,auto_ocr_v2,True,empty_name+invalid_nid
+augmented_4_3525139.jpg,ثىراق حسين إبراهيم عمرى رجب,26512283648468,True,auto_ocr_v2,False,
+augmented_53_5619042.jpg,,28210216078368,True,auto_ocr_v2,True,empty_name
+augmented_5_5460815.jpg,Cو ير حماا ذراد عصام,28202316040288,True,auto_ocr_v2,False,
+augmented_61_3299934.jpg,,7016717751,True,auto_ocr_v2,True,empty_name+invalid_nid
+augmented_62_6937838.jpg,جمانة عبدالكريم كامل دضا فهد,29808302259580,True,auto_ocr_v2,False,
+augmented_64_9716859.jpg,علي دضا نور زين زين,28303013517782,True,auto_ocr_v2,False,
+augmented_65_2666215.jpg,روان ذكريا دضا إياد عبدالكريم,28507234412464,True,auto_ocr_v2,False,
+augmented_67_8447731.jpg,,3716012251,True,auto_ocr_v2,True,empty_name+invalid_nid
+augmented_69_1192707.jpg,,,True,auto_ocr_v2,True,empty_name+invalid_nid
+augmented_70_9004097.jpg,؟؟,00349393252,True,auto_ocr_v2,True,invalid_nid
+augmented_72_985889.jpg,,5011016006,True,auto_ocr_v2,True,empty_name+invalid_nid
+augmented_74_1315898.jpg,إشراق ذين صلاح سليمان زكريا,27710175330355,True,auto_ocr_v2,False,
+augmented_75_5985604.jpg,,756716551,True,auto_ocr_v2,True,empty_name+invalid_nid
+augmented_76_5382042.jpg,جنر مؤيد رضا عمرو دضا,27502094343007,True,auto_ocr_v2,False,
+augmented_7_3186817.jpg,دانيا حب خالد عمر صلاح,29809228866488,True,auto_ocr_v2,False,
+augmented_81_8415593.jpg,,0616018751,True,auto_ocr_v2,True,empty_name+invalid_nid
+augmented_85_8019320.jpg,عىدالدحمن رائد سعبد,27201152393184,True,auto_ocr_v2,False,
+augmented_86_3769156.jpg,ديحانة معتز رشاد جمال حسين,26602281307526,True,auto_ocr_v2,False,
+augmented_87_2652323.jpg,ائد سعيد خالد رجب ارع الجمهورية,30603103722,True,auto_ocr_v2,True,invalid_nid
+augmented_8_2798916.jpg,,0610715006,True,auto_ocr_v2,True,empty_name+invalid_nid
+augmented_90_6052971.jpg,نادرة عدى عدى عبدالمجيد رائد,28807223766958,True,auto_ocr_v2,False,
+augmented_98_3349645.jpg,ندل خالد نواف عمرو أمجد,29611272647387,True,auto_ocr_v2,False,
+augmented_99_2481155.jpg,,5015012006,True,auto_ocr_v2,True,empty_name+invalid_nid
+augmented_9_8809306.jpg,,7017016006,True,auto_ocr_v2,True,empty_name+invalid_nid

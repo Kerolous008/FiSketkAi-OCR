@@ -1,0 +1,31 @@
+image,name,national_id,verified_by_human,reviewer,excluded,exclude_reason,prefix
+ID101.jpg,إشراق حسين إبراهيم عمري رجب,36484682812652,True,Senior CV Engineer,False,,ID
+ID106.jpg,حبيبة أمجد فارس أسامة سامر,29139760701023,True,Senior CV Engineer,False,,ID
+ID118.jpg,إسراء حاتم عيس سليمان حاتم,21126813392218,True,Senior CV Engineer,False,,ID
+ID119.jpg,عبدالله إبراهيم سليمان معتز هاني,27202217043530,True,Senior CV Engineer,False,,ID
+ID12.jpg,هاني عصام رامي خالد رشيد,29912146484220,True,Senior CV Engineer,False,,ID
+ID126.jpg,رجب إدريس سليمان رشاد رامي,28006261008256,True,Senior CV Engineer,False,,ID
+ID143.jpg,مراد خالد حمزة مجدى رائد,29710162619437,True,auto_ocr_v2,False,,ID
+ID159.jpg,لطبفة مالك رضا ماجد مراد,26603149505264,True,auto_ocr_v2,False,,ID
+ID163.jpg,آمنة رائد حافظ حسام عبدالله,30301099799067,True,auto_ocr_v2,False,,ID
+ID172.jpg,إيناس سرحان كامل عمرو عبدالله,29312255214290,True,auto_ocr_v2,False,,ID
+ID175.jpg,علي ناصر عبدالرحمن رائد سعبد,27201152393184,True,auto_ocr_v2,False,,ID
+ID180.jpg,ريحانة رضا جلال مراد رشيد,26807259589694,True,auto_ocr_v2,False,,ID
+ID23.jpg,ناهد زين أحمد عبدالرحمن ياسر,30402207491720,True,auto_ocr_v2,False,,ID
+ID26.jpg,عبدالكريم حبيب رؤوف بلال حاتم,28208229350596,True,auto_ocr_v2,False,,ID
+ID27.jpg,أمجد يوسف أكدم طارق جمال,27507061582001,True,auto_ocr_v2,False,,ID
+ID30.jpg,هاني وائل رائد صلاح عادل,30601168375021,True,auto_ocr_v2,False,,ID
+ID45.jpg,سهر عبدالرحمن حافظ رائد عمرو,29001103594392,True,auto_ocr_v2,False,,ID
+ID48.jpg,نهر رامي رامي زين إدريس,26212241757031,True,auto_ocr_v2,False,,ID
+ID66.jpg,سهاد إلياس عمرو عادل زكريا,26408014976896,True,auto_ocr_v2,False,,ID
+ID76.jpg,سهر خالد أمجد عىل محمد,26604191179571,True,auto_ocr_v2,False,,ID
+ID84.jpg,مجدى خالد عماد عبدالكريم فارس,27303043170109,True,auto_ocr_v2,False,,ID
+ID97.jpg,جمان إياد حافظ رائف إدريس,28411124543801,True,auto_ocr_v2,False,,ID
+ID98.jpg,مي وليد دضا عبدالله عبدالمجيد,29001314140450,True,auto_ocr_v2,False,,ID
+augmented_112_2311505.jpg,أبهم جمال عمران إبراهيم نواف,28104126505106,True,auto_ocr_v2,False,,aug
+augmented_118_7956103.jpg,رياض رافت أمجد رشيد وائل,26909264841085,True,auto_ocr_v2,False,,aug
+augmented_141_9986765.jpg,رجب جهاد حاتم رامي محمود,26908035912890,True,auto_ocr_v2,False,,aug
+augmented_174_3025751.jpg,سهر خالد أمجد عبد محمد,26604191179571,True,auto_ocr_v2,False,,aug
+augmented_25_5882849.jpg,مريم شادى معتز صلاح بلال,30005298945257,True,auto_ocr_v2,False,,aug
+augmented_62_6937838.jpg,جمانة عبدالكريم كامل دضا فهد,29808302259580,True,auto_ocr_v2,False,,aug
+augmented_65_2666215.jpg,روان ذكريا دضا إياد عبدالكريم,28507234412464,True,auto_ocr_v2,False,,aug
