@@ -15,8 +15,21 @@ import streamlit as st
 from PIL import Image
 
 # Pipeline imports
-from idcard.rectify import rectify
-from idcard.fields import extract_fields
+from idcard.rectify import rectify, _get_orientation_model
+from idcard.fields import extract_fields, _get_objects_model
+from idcard.ocr import _get_digit_model, _get_reader
+
+
+@st.cache_resource(show_spinner="⏳ جاري تحميل الموديلات لأول مرة...")
+def preload_models():
+    _get_orientation_model()
+    _get_objects_model()
+    _get_digit_model()
+    _get_reader()
+    return True
+
+
+preload_models()
 
 # ── Page Configuration ────────────────────────────────────────────────────────
 st.set_page_config(
@@ -90,6 +103,7 @@ input_mode = st.sidebar.radio(
 )
 
 st.sidebar.markdown("---")
+include_address = st.sidebar.checkbox("📍 استخراج العنوان", value=True)
 st.sidebar.markdown(
     """
     **المواصفات:**
@@ -149,7 +163,7 @@ if img_bgr is not None:
         rect_img = rect["image"]
         
         # 2. Extract Fields using 720-card YOLO division + multi-stage preprocessing
-        fields = extract_fields(rect_img)
+        fields = extract_fields(rect_img, include_address=include_address)
         t_total = time.perf_counter() - t_start
 
     col_img, col_results = st.columns([1, 1.2])

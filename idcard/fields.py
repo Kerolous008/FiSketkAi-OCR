@@ -66,7 +66,7 @@ def _yolo_roi_for_field(img: np.ndarray, field_name: str) -> dict | None:
     return None
 
 
-def extract_fields(img_1000x630: np.ndarray) -> dict:
+def extract_fields(img_1000x630: np.ndarray, include_address: bool = True) -> dict:
     """
     Extract all fields using the 720-card trained YOLO object detector (detect_odjects.pt)
     for exact field localization (photo, address, name, NID), with fallback to calibrated ROIs.
@@ -115,14 +115,17 @@ def extract_fields(img_1000x630: np.ndarray) -> dict:
     photo_crop = extract_photo(img_1000x630, roi=photo_roi)
 
     # ── Step 3: Extract Address (Strictly isolated from Name Line 2) ──
-    addr_roi = detected_boxes.get("address")
-    if addr_roi:
-        # Guarantee ymin is at least 300 to eliminate any name bleed
-        addr_roi_clean = dict(addr_roi)
-        addr_roi_clean["ymin"] = max(addr_roi_clean["ymin"], 300)
-        address = extract_address(img_1000x630, roi=addr_roi_clean)
+    if include_address:
+        addr_roi = detected_boxes.get("address")
+        if addr_roi:
+            # Guarantee ymin is at least 300 to eliminate any name bleed
+            addr_roi_clean = dict(addr_roi)
+            addr_roi_clean["ymin"] = max(addr_roi_clean["ymin"], 300)
+            address = extract_address(img_1000x630, roi=addr_roi_clean)
+        else:
+            address = extract_address(img_1000x630, roi=FIELD_ROIS["address"])
     else:
-        address = extract_address(img_1000x630, roi=FIELD_ROIS["address"])
+        address = ""
 
     # ── Step 4: Extract Full Name (Capped at y=295 before address) ──
     name_roi = dict(FIELD_ROIS["name"])
