@@ -24,7 +24,9 @@ def _get_reader():
     global _reader
     if _reader is None:
         import easyocr
-        _reader = easyocr.Reader(["ar"], gpu=False, verbose=False)
+        import torch
+        use_gpu = torch.cuda.is_available()
+        _reader = easyocr.Reader(["ar"], gpu=use_gpu, verbose=False)
     return _reader
 
 
@@ -326,6 +328,10 @@ def extract_name(img_1000x630: np.ndarray, roi: dict = None) -> str:
 
         if len(candidate.split()) > len(best_name.split()):
             best_name = candidate
+
+        # Fast path: if first pass already extracted >= 3 words, skip second OCR pass
+        if len(best_name.split()) >= 3:
+            break
 
     return best_name
 
